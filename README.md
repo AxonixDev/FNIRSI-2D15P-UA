@@ -1,7 +1,7 @@
-# FNIRSI 2D15P — UA mod 1.2 / 1.3 / 1.4 / 1.5 / 1.6
+# FNIRSI 2D15P — UA mod 1.2 / 1.3 / 1.4 / 1.5 / 1.6 / 1.7
 
-Unofficial modification of the **FNIRSI 2D15P** firmware: **Ukrainian interface language**, **corrected English translation** and (in 1.3–1.6) **fixes for some stock issues and small new features**.
-Неофіційна модифікація прошивки осцилографа **FNIRSI 2D15P**: **українська мова інтерфейсу**, **виправлений англійський переклад** і (у версіях 1.3–1.6) **виправлення частини заводських вад і невеликі нові функції**.
+Unofficial modification of the **FNIRSI 2D15P** firmware: **Ukrainian interface language**, **corrected English translation** and (in 1.3–1.7) **fixes for some stock issues and small new features**.
+Неофіційна модифікація прошивки осцилографа **FNIRSI 2D15P**: **українська мова інтерфейсу**, **виправлений англійський переклад** і (у версіях 1.3–1.7) **виправлення частини заводських вад і невеликі нові функції**.
 
 ---
 
@@ -11,24 +11,28 @@ Unofficial modification of the **FNIRSI 2D15P** firmware: **Ukrainian interface 
 > The patch checks the checksum and **will refuse** any other version. Do not try to bypass this: the changes target exact addresses of this version, and on other firmware the device may fail to boot.
 
 ### Which version
-| | **1.2** | **1.3** | **1.4** | **1.5** | **1.6** |
-|---|---|---|---|---|---|
-| Ukrainian language and corrected English | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Generator: non-sine waveforms up to **5 MHz** (stock limit 2 MHz) | — | ✓ | ✓ | ✓ | ✓ |
-| Beep in diode mode | — | ✓ | ✓ | ✓ | ✓ |
-| "OL" instead of ".OL" | — | ✓ | ✓ | ✓ | ✓ |
-| **Menu** key works in the generator and multimeter | — | — | ✓ | ✓ | ✓ |
-| Hidden-filter marker (frequency below 4.19 MHz) | — | — | ✓ | ✓ | ✓ |
-| Relative measurement (REL) in the multimeter | — | — | — | ✓ | ✓ |
-| **Single** key restores the previous trigger mode | — | — | — | ✓ | ✓ |
-| Multimeter: "Max" above "Min" | — | — | — | ✓ | ✓ |
-| Battery: no sudden shutdowns from voltage dips | — | — | — | ✓ | ✓ |
-| Generator controlled with the **knobs** | — | — | — | — | ✓ |
-| Battery: **percentage** instead of the icon, lightning while charging | — | — | — | — | ✓ |
-| USB drive page: the **ON** button is framed | — | — | — | — | ✓ |
-| Long press of **Menu** switches oscilloscope / multimeter / generator | — | — | — | — | ✓ |
-| Patch file | `…-1.2.bps` | `…-1.3.bps` | `…-1.4.bps` | `…-1.5.bps` | `…-1.6.bps` |
-| Result CRC32 | `3DD5A6F0` | `CA67F6A9` | `BA028F8D` | `5CF4B48D` | `76208FBF` |
+| | **1.2** | **1.3** | **1.4** | **1.5** | **1.6** | **1.7** |
+|---|---|---|---|---|---|---|
+| Ukrainian language and corrected English | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Generator: non-sine waveforms up to **5 MHz** (stock limit 2 MHz) | — | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Beep in diode mode | — | ✓ | ✓ | ✓ | ✓ | ✓ |
+| "OL" instead of ".OL" | — | ✓ | ✓ | ✓ | ✓ | ✓ |
+| **Menu** key works in the generator and multimeter | — | — | ✓ | ✓ | ✓ | ✓ |
+| Hidden-filter marker (frequency below 4.19 MHz) | — | — | ✓ | ✓ | ✓ | ✓ |
+| Relative measurement (REL) in the multimeter | — | — | — | ✓ | ✓ | ✓ |
+| **Single** key restores the previous trigger mode | — | — | — | ✓ | ✓ | ✓ |
+| Multimeter: "Max" above "Min" | — | — | — | ✓ | ✓ | ✓ |
+| Battery: no sudden shutdowns from voltage dips | — | — | — | ✓ | ✓ | ✓ |
+| Generator controlled with the **knobs** | — | — | — | — | ✓ | ✓ |
+| Battery: **percentage** instead of the icon, lightning while charging | — | — | — | — | ✓ | ✓ |
+| USB drive page: the **ON** button is framed | — | — | — | — | ✓ | ✓ |
+| Long press of **Menu** switches oscilloscope / multimeter / generator | — | — | — | — | ✓ | ✓ |
+| Multimeter: **small top knob** switches the function | — | — | — | — | — | ✓ |
+| Multimeter: **spike filter**, no noise near zero | — | — | — | — | — | ✓ |
+| Reminder: **generator left on** (beeps every 5 min) | — | — | — | — | — | ✓ |
+| **USB commands** for the PC program | — | — | — | — | — | ✓ |
+| Patch file | `…-1.2.bps` | `…-1.3.bps` | `…-1.4.bps` | `…-1.5.bps` | `…-1.6.bps` | `…-1.7.bps` |
+| Result CRC32 | `3DD5A6F0` | `CA67F6A9` | `BA028F8D` | `5CF4B48D` | `76208FBF` | `42CB41AB` |
 
 Full patch names: `2D15P_V2.7.0.7_UA-mod-<version>.bps`.
 
@@ -37,6 +41,7 @@ Full patch names: `2D15P_V2.7.0.7_UA-mod-<version>.bps`.
 - **1.4** — everything in 1.3, plus easier navigation (Menu) and an honest marker when the scope smooths the signal.
 - **1.5** — everything in 1.4, plus relative measurement in the multimeter, the Single key fix, a more stable battery reading and translation fixes.
 - **1.6** — everything in 1.5, plus generator control with the knobs, switching instruments with a long press of Menu, battery percentage measured on a real discharge curve, and a framed ON button on the USB drive page.
+- **1.7** — everything in 1.6, plus multimeter function switching with the small knob, a filter against spikes and noise in the multimeter reading, a reminder about a generator left on, and USB commands for the PC program (published alongside).
 - Older versions stay available: new releases come out alongside them, not instead of them. Pick the one you need.
 - **All patches apply to the stock V2.7.0.7**, not on top of each other. Do not apply a newer version over an already patched older one.
 
@@ -50,10 +55,9 @@ The project is alive, but new releases will come out more slowly. The quick chan
 So a long pause between versions does not mean the project is abandoned — I keep working on it as time, resources and the complexity of each task allow.
 
 I collect ideas and requests everywhere: Issues, forums and chats. I read everything, but what to implement and when is my decision, based on usefulness and complexity.
-
 I do not accept money donations. If you want to help the project with test equipment, contact me. A specific feature can also be moved up: for a fee I will put other tasks aside and do it sooner. You pay for my time, not for exclusivity — the feature will still be published in this repository for everyone under GPL-3.0.
 
-**Contact:** questions, requests and bug reports — via the Issues tab. Equipment for testing or a paid feature — by e-mail: [axonixdev.contact@gmail.com](mailto:axonixdev.contact@gmail.com).
+**Contact:** questions, requests and bug reports — via the Issues tab. Equipment for testing or a paid feature — by e-mail: `axonixdev.contact [at] gmail [dot] com`.
 
 ### What's done (all versions)
 | | |
@@ -68,16 +72,16 @@ I do not accept money donations. If you want to help the project with test equip
 - **Cyrillic in all six device fonts**, matched to the stock Latin height and weight (Fixel typeface).
 - **Corrected English**, e.g. "Level" → "Horizontal", "Ramp" → "Triangle", "Skew" → "Offset", "Regarding" → "About", "Auto Shut" → "Auto Off", "2.bmpSaving..." → "2.bmp saving...".
 - **Three-row top menu**: full labels fit and no longer cover the submenu; touch zones enlarged.
-- About page shows the mod version, e.g. "Version (UA mod 1.6)".
+- About page shows the mod version, e.g. "Version (UA mod 1.7)".
 
-### New in 1.3 (also in 1.4–1.6)
+### New in 1.3 (also in 1.4–1.7)
 - **Generator up to 5 MHz** for all waveforms except sine (sine stays at 10 MHz). The stock firmware silently limits non-sine waveforms to 2 MHz.
   - **Orange frequency with "!"** (e.g. "4.4!") means: the frequency is above 2 MHz and the waveform shape is **distorted**. The reason is hardware: the generator DAC (about 50 MSa/s) cannot reproduce the shape exactly. The frequency itself is accurate.
   - Usable limits from my measurements: square up to about 5 MHz, triangle 3–5 MHz, half wave ~3 MHz, staircase and full wave recognizable up to 5 MHz. Above 5 MHz non-sine waveforms turn into a sine or garbage, so the limit is not raised further.
 - **Beep in diode mode** when the reading is below 0.05 V (shorted probes), with the same sound as continuity. Like continuity, it beeps even at zero volume, because it is a measurement signal, not a key click.
 - **"OL"** without the dot on overload.
 
-### New in 1.4 (also in 1.5, 1.6)
+### New in 1.4 (also in 1.5–1.7)
 - **Menu key in the generator and multimeter.** In the stock firmware it only works in the scope. Now, from the generator or multimeter, it opens the same general menu as in the scope. Before, you had to press Back first.
 - **Hidden-filter marker.** When the measured frequency is below 4.19 MHz (2²² Hz), the scope smooths the signal (see "Known stock issues"). In that case the frequency is now highlighted with an **amber plate and black digits** in two places: the "Freq" row of the measurement list and the top F field.
   - The frequency value itself is correct. The plate warns about something else: **the waveform on screen is smoothed**, so edges, ringing and overshoot cannot be trusted.
@@ -86,7 +90,7 @@ I do not accept money donations. If you want to help the project with test equip
   - The colour is deliberate: red is reserved for a future "invalid data / device limit" marker, and amber with black digits reads best on this screen.
 - The top **F field shows the frequency of the trigger source channel** (Trigger menu → CH1/CH2), not of the currently selected channel. This is stock behavior; the filter itself decides per channel, from that channel's own frequency.
 
-### New in 1.5 (also in 1.6)
+### New in 1.5 (also in 1.6, 1.7)
 - **Relative measurement (REL) in the multimeter.** **Long press Run** stores the current reading as zero, and the display then shows the difference from it. Another long press turns it off. Works for **DC voltage, resistance, diode and capacitance**.
   - Main use: subtract the probe resistance (short the probes → long Run), or the stray capacitance of probes and leads.
   - The reference survives auto-ranging. Changing the function turns REL off.
@@ -97,7 +101,7 @@ I do not accept money donations. If you want to help the project with test equip
 - **Battery:** the charge reading is averaged, so a short voltage dip under load should no longer cause a sudden shutdown. The shutdown threshold is unchanged.
 - **Ukrainian Display menu:** clearer labels; line breaks now fall between words.
 
-### New in 1.6
+### New in 1.6 (also in 1.7)
 - **Generator controlled with the knobs** (requested in GitHub issue #3). On the generator page:
   - **large knob, press** — select the row: frequency → amplitude → duty cycle (only the rows the waveform has). The selected row has a blue frame;
   - **small top knob, turn** — change the value of the selected row;
@@ -112,13 +116,34 @@ I do not accept money donations. If you want to help the project with test equip
   - **Runtime depends heavily on the load.** The curve was measured with one channel on and **the generator running at 1 V**: about **85 minutes** from full charge to shutdown. The generator takes its output power from the battery, so it is the biggest consumer; at **3 V** the battery drains much faster. With the scope or multimeter only (no generator) the device runs considerably longer, and the percentage in the middle of the range may read a few percent high.
 - **USB drive page: the ON button is framed** with a blue outline. In the stock firmware it is a grey label that does not look like a button.
 
+### New in 1.7
+- **Multimeter: the small top knob switches the function.** Turning right moves to the next function icon, turning left to the previous one, in the same order as the icons on screen (Auto → V → Ω → … → mA → A). At the ends it stops, it does not wrap around. Pressing the knob works as before (DC/AC). On the scope and generator pages the knob works as in 1.6.
+  - Note: turning through to **mA** or **A** switches the meter to current measurement. Check which jacks the probes are in before you measure.
+- **Multimeter: filter against spikes and noise.** Applied to the reading before it reaches the screen, so the large number, the graph and "Max"/"Min" all show the filtered value.
+  - **Single spikes are removed:** the shown value is the median of the last three readings. A value that jumps for one reading and comes back is not shown.
+  - **Near zero (DC voltage below 0.014 V)** a value is shown only if the last three readings agree within 0.0003 V; otherwise 0.0000 is shown. Floating probes pick up interference (your hand near the VΩ jack is enough) and used to show random millivolts; now the reading stays at zero. A real, steady small voltage is still shown.
+  - **The cost:** the reading lags by one measurement (about 0.3 s); a small voltage appears after 2–3 measurements; resistance settles a little slower. A real short transient (for example the input discharging after you disconnect) is still shown if it lasts for two readings or more.
+- **Reminder about a generator left on.** If the generator output is on (Run) and no key, knob or touch is used for **5 minutes**, the device gives **three short beeps** and repeats them every 5 minutes. Any key, knob or touch restarts the count; switching the output off (Stop) silences it. Works on every page, because the generator keeps running in the background. The generator is the biggest battery consumer (see 1.6).
+- **USB commands for the PC program.** New commands on the virtual COM port (`PING`, `STA?`, `DMM?`, `SET?`) let a computer read the multimeter (function, value, unit, DC/AC, HOLD, REL) and the oscilloscope measurements shown on screen. The stock commands are unchanged. The commands only read; they cannot change settings or calibration.
+
+### PC program (new, published with 1.7)
+`2d15p_pc.py` shows the multimeter and oscilloscope readings on a computer: large display, graph, statistics, log to CSV. Interface in English and Ukrainian (Settings → Language).
+- **Needs firmware 1.7** (the commands above). With other firmware it will not find the device.
+- **Requirements:** Python 3 (tested on Windows; Linux should work but has not been tested) and the `pyserial` package: `pip install pyserial`. For the screenshot button also `pip install pillow`.
+- **Run:** `python 2d15p_pc.py`. The device is found automatically on its COM port. `python 2d15p_pc.py --demo` starts without a device.
+- **Without Python (Windows):** `2D15P_PC.exe` from the release (the same program packed with PyInstaller, 16.9 MB). SHA-256 `5fe9013a6e19d73ff53477c86eb6e794f8c4de0c9dd3c425b8e96c2a59786794`.
+  - Windows may show "Windows protected your PC" on first start, because the file is not digitally signed: click "More info" → "Run anyway".
+  - [VirusTotal check](https://www.virustotal.com/gui/file/5fe9013a6e19d73ff53477c86eb6e794f8c4de0c9dd3c425b8e96c2a59786794): 5 of 69 engines flag it, all of them heuristic/ML engines (Arctic Wolf, Bkav Pro, DeepInstinct, SecureAge, SentinelOne Static ML); Microsoft, Kaspersky, ESET, BitDefender, Avast and the others find nothing. This is a known false positive for programs packed with PyInstaller. If you do not trust the .exe, use the `.py` file: its source is open.
+- ⚠️ **While the device is connected by USB, the oscilloscope probe ground is connected to the computer ground (measured: 0 Ω).** Do not clip the probe ground to points that are not at ground potential (mains, live parts of switching power supplies, floating circuits). For such measurements unplug USB and run on battery. The program shows this warning on every start.
+- The program reads what the device has measured; it does not measure anything itself and has no calibration functions.
+
 ### What's NOT changed
-Measurement and calibration logic are stock. FPGA issues (below) cannot be fixed from the MCU side.
+Measurement and calibration logic are stock; in 1.7 only the multimeter reading is filtered before display (see above). FPGA issues (below) cannot be fixed from the MCU side.
 
 ### Installation
 1. Download the **official** V2.7.0.7 firmware from FNIRSI and unzip it (`2D15P_V2.7.0.7_260826.bin`).
 2. Open **Rom Patcher JS**: https://www.marcrobledo.com/RomPatcher.js/ (runs in the browser, phones included). Alternative: Floating IPS (Flips).
-3. Select the firmware as "ROM file" and the patch of your chosen version (`...-1.2.bps` … `...-1.6.bps`) as "Patch file", click "Apply patch", save the result.
+3. Select the firmware as "ROM file" and the patch of your chosen version (`...-1.2.bps` … `...-1.7.bps`) as "Patch file", click "Apply patch", save the result.
 4. Make sure the result is named **exactly** `2D15P_V2.7.0.7_260826.bin` (CRC32 in the table above).
 5. On the device: **Menu** button → **USB Sharing** → **ON**, copy the file into the **`Upgrade file`** folder, power cycle.
 6. **Settings → Language → «Українська»** (or keep English). The language setting is kept between updates.
@@ -171,24 +196,28 @@ Tested on one unit. Use at your own risk. Not affiliated with FNIRSI. Please rep
 > Патч перевіряє контрольну суму і **не застосується** до іншої версії. Не намагайтеся обійти цю перевірку: зміни прив'язані до точних адрес саме цієї версії, і на іншій прошивці прилад може не запуститися.
 
 ### Яку версію обрати
-| | **1.2** | **1.3** | **1.4** | **1.5** | **1.6** |
-|---|---|---|---|---|---|
-| Українська мова й виправлена англійська | ✓ | ✓ | ✓ | ✓ | ✓ |
-| Генератор: несинусоїдні форми до **5 МГц** (заводська межа 2 МГц) | — | ✓ | ✓ | ✓ | ✓ |
-| Звук у режимі діода | — | ✓ | ✓ | ✓ | ✓ |
-| «OL» замість «.OL» | — | ✓ | ✓ | ✓ | ✓ |
-| Кнопка **Menu** працює в генераторі й мультиметрі | — | — | ✓ | ✓ | ✓ |
-| Позначка прихованого фільтра (частота нижче 4,19 МГц) | — | — | ✓ | ✓ | ✓ |
-| Відносний вимір (REL) у мультиметрі | — | — | — | ✓ | ✓ |
-| Кнопка **Single** повертає попередній режим запуску | — | — | — | ✓ | ✓ |
-| Мультиметр: «Макс.» над «Мін.» | — | — | — | ✓ | ✓ |
-| Батарея: без раптових вимкнень від просідання напруги | — | — | — | ✓ | ✓ |
-| Керування генератором **ручками** | — | — | — | — | ✓ |
-| Батарея: **відсотки** замість значка, блискавка під час заряджання | — | — | — | — | ✓ |
-| Сторінка USB-диска: кнопка **«Увімк.»** у рамці | — | — | — | — | ✓ |
-| Довге натискання **Menu** перемикає осцилограф / мультиметр / генератор | — | — | — | — | ✓ |
-| Файл патча | `…-1.2.bps` | `…-1.3.bps` | `…-1.4.bps` | `…-1.5.bps` | `…-1.6.bps` |
-| CRC32 результату | `3DD5A6F0` | `CA67F6A9` | `BA028F8D` | `5CF4B48D` | `76208FBF` |
+| | **1.2** | **1.3** | **1.4** | **1.5** | **1.6** | **1.7** |
+|---|---|---|---|---|---|---|
+| Українська мова й виправлена англійська | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Генератор: несинусоїдні форми до **5 МГц** (заводська межа 2 МГц) | — | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Звук у режимі діода | — | ✓ | ✓ | ✓ | ✓ | ✓ |
+| «OL» замість «.OL» | — | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Кнопка **Menu** працює в генераторі й мультиметрі | — | — | ✓ | ✓ | ✓ | ✓ |
+| Позначка прихованого фільтра (частота нижче 4,19 МГц) | — | — | ✓ | ✓ | ✓ | ✓ |
+| Відносний вимір (REL) у мультиметрі | — | — | — | ✓ | ✓ | ✓ |
+| Кнопка **Single** повертає попередній режим запуску | — | — | — | ✓ | ✓ | ✓ |
+| Мультиметр: «Макс.» над «Мін.» | — | — | — | ✓ | ✓ | ✓ |
+| Батарея: без раптових вимкнень від просідання напруги | — | — | — | ✓ | ✓ | ✓ |
+| Керування генератором **ручками** | — | — | — | — | ✓ | ✓ |
+| Батарея: **відсотки** замість значка, блискавка під час заряджання | — | — | — | — | ✓ | ✓ |
+| Сторінка USB-диска: кнопка **«Увімк.»** у рамці | — | — | — | — | ✓ | ✓ |
+| Довге натискання **Menu** перемикає осцилограф / мультиметр / генератор | — | — | — | — | ✓ | ✓ |
+| Мультиметр: **мала верхня ручка** перемикає функцію | — | — | — | — | — | ✓ |
+| Мультиметр: **фільтр викидів**, без шуму біля нуля | — | — | — | — | — | ✓ |
+| Нагадування: **генератор не вимкнено** (писк кожні 5 хв) | — | — | — | — | — | ✓ |
+| **Команди USB** для програми на ПК | — | — | — | — | — | ✓ |
+| Файл патча | `…-1.2.bps` | `…-1.3.bps` | `…-1.4.bps` | `…-1.5.bps` | `…-1.6.bps` | `…-1.7.bps` |
+| CRC32 результату | `3DD5A6F0` | `CA67F6A9` | `BA028F8D` | `5CF4B48D` | `76208FBF` | `42CB41AB` |
 
 Повні назви патчів: `2D15P_V2.7.0.7_UA-mod-<версія>.bps`.
 
@@ -197,6 +226,7 @@ Tested on one unit. Use at your own risk. Not affiliated with FNIRSI. Please rep
 - **1.4** — усе з 1.3 плюс зручніше керування (Menu) і чесна позначка, коли прилад згладжує сигнал.
 - **1.5** — усе з 1.4 плюс відносний вимір у мультиметрі, кнопка Single, стабільніша батарея і правки перекладу.
 - **1.6** — усе з 1.5 плюс керування генератором ручками, перемикання приладів довгим натисканням Menu, відсотки заряду за виміряною кривою розряду і рамка навколо кнопки «Увімк.» на сторінці USB-диска.
+- **1.7** — усе з 1.6 плюс перемикання функцій мультиметра малою ручкою, фільтр проти викидів і шуму в показі мультиметра, нагадування про не вимкнений генератор і команди USB для програми на ПК (публікується поруч).
 - Старі версії лишаються доступними: нові випуски виходять поруч, а не замість них. Оберіть ту, яка вам потрібна.
 - **Усі патчі накладаються на заводську V2.7.0.7**, а не один на інший. Не накладайте новішу версію поверх уже пропатченої старшої.
 
@@ -210,10 +240,9 @@ Tested on one unit. Use at your own risk. Not affiliated with FNIRSI. Please rep
 Тож довга пауза між версіями не означає, що проєкт закинуто: я працюю над ним у міру часу, можливостей і складності кожної задачі.
 
 Ідеї та побажання я збираю звідусіль: з Issues, форумів і чатів. Читаю все, але що і коли впроваджувати, вирішую сам, оцінивши користь і складність.
-
 Грошових пожертв я не приймаю. Якщо хочете допомогти проєкту обладнанням для тестів, напишіть мені. Окрему функцію можна й прискорити: за оплату я відкладу інші задачі й зроблю її раніше. Це оплата за мій час, а не за ексклюзивність: функція все одно з'явиться в репозиторії для всіх на умовах GPL-3.0.
 
-**Зв'язок:** питання, побажання й повідомлення про помилки — через розділ Issues. Щодо обладнання для тестів або оплачуваної функції — на пошту [axonixdev.contact@gmail.com](mailto:axonixdev.contact@gmail.com).
+**Зв'язок:** питання, побажання й повідомлення про помилки — через розділ Issues. Щодо обладнання для тестів або оплачуваної функції — на пошту `axonixdev.contact [at] gmail [dot] com`.
 
 ### Що зроблено (усі версії)
 | | |
@@ -229,16 +258,16 @@ Tested on one unit. Use at your own risk. Not affiliated with FNIRSI. Please rep
 - **Виправлена англійська**, наприклад: «Level» → «Horizontal», «Ramp» → «Triangle», «Skew» → «Offset», «Regarding» → «About», «Auto Shut» → «Auto Off», «2.bmpSaving...» → «2.bmp saving...».
 - **Верхнє меню в три ряди**: повні назви вміщаються і більше не перекривають підменю, зони дотику кнопок розширено.
 - Рядок стану: короткі назви режимів синхронізації, які не переносяться.
-- У «Про прилад» видно версію моду, наприклад «Версія (UA-мод 1.6)».
+- У «Про прилад» видно версію моду, наприклад «Версія (UA-мод 1.7)».
 
-### Що додано в 1.3 (є і в 1.4–1.6)
+### Що додано в 1.3 (є і в 1.4–1.7)
 - **Генератор до 5 МГц** для всіх форм, крім синуса (синус, як і раніше, до 10 МГц). Заводська прошивка мовчки обрізає несинусоїдні форми до 2 МГц.
   - **Помаранчева частота зі знаком «!»** (наприклад «4.4!») означає: частота вища за 2 МГц, і форма сигналу вже **спотворюється**. Причина апаратна: ЦАП генератора (приблизно 50 млн точок/с) не встигає точно відтворити форму. Частота при цьому точна.
   - Реальні межі за моїми вимірами: прямокутник придатний приблизно до 5 МГц, трикутник 3–5 МГц, півхвиля ~3 МГц, сходинки й повна хвиля впізнавані до 5 МГц. Вище 5 МГц несинусоїдні форми перетворюються на синус або сміття, тому далі межу не піднято.
 - **Звук у режимі діода**: писк, коли показ нижче 0,05 В (замкнені щупи), тим самим звуком, що й у прозвонці. Як і прозвонка, пищить навіть при нульовій гучності, бо це сигнал виміру, а не звук кнопок.
 - **«OL»** без крапки при перевантаженні.
 
-### Що додано в 1.4 (є і в 1.5, 1.6)
+### Що додано в 1.4 (є і в 1.5–1.7)
 - **Кнопка Menu в генераторі й мультиметрі.** У заводській прошивці вона працює лише в осцилографі. Тепер з генератора чи мультиметра вона відкриває те саме загальне меню, що й в осцилографі. Раніше для цього треба було спершу вийти «Назад».
 - **Позначка прихованого фільтра.** Коли виміряна частота нижча за 4,19 МГц (2²² Гц), прилад згладжує сигнал (див. «Відомі заводські вади»). Тепер у цьому разі частота виділяється **бурштиновою плашкою з чорними цифрами** у двох місцях: у рядку «Част.» нижнього списку вимірювань і у верхньому полі F.
   - Саме число частоти правильне. Плашка попереджає інше: **форма сигналу на екрані згладжена**, тому фронтам, дзвону й викидам довіряти не можна.
@@ -247,7 +276,7 @@ Tested on one unit. Use at your own risk. Not affiliated with FNIRSI. Please rep
   - Колір обрано не випадково: червоний залишено для майбутньої позначки «дані некоректні / межа приладу», а бурштиновий фон з чорними цифрами читається на екрані найкраще.
 - Верхнє поле **F показує частоту каналу-джерела синхронізації** (меню «Синхронізація» → CH1/CH2), а не того каналу, що зараз вибраний. Так у заводській прошивці; фільтр при цьому вирішує для кожного каналу окремо, за його власною частотою.
 
-### Що додано в 1.5 (є і в 1.6)
+### Що додано в 1.5 (є і в 1.6, 1.7)
 - **Відносний вимір (REL) у мультиметрі.** **Довге натискання Run** запам'ятовує поточне показання як нуль, і далі прилад показує різницю відносно нього. Повторне довге натискання вимикає режим. Працює для **постійної напруги, опору, діода й ємності**.
   - Головне застосування: відняти опір щупів (замкніть щупи → довге Run) або власну ємність щупів і проводів.
   - Опорне значення переживає автоперемикання діапазону. Зміна функції вимикає режим.
@@ -258,7 +287,7 @@ Tested on one unit. Use at your own risk. Not affiliated with FNIRSI. Please rep
 - **Батарея:** вимір заряду усереднюється, тож коротке просідання напруги під навантаженням більше не має спричиняти раптового вимкнення. Поріг вимкнення не змінено.
 - **Переклад меню «Дисплей»:** «Вигляд сигналу», «Яскрав. сигналу», «Згасання» (було «Післясвічення»), «Стерти». Підписи переносяться між словами, а не посеред слова.
 
-### Що додано в 1.6
+### Що додано в 1.6 (є і в 1.7)
 - **Керування генератором ручками** (запит у GitHub №3). На сторінці генератора:
   - **велика ручка, натискання** — вибір рядка: частота → амплітуда → заповнення (лише ті рядки, що є в цієї форми). Вибраний рядок обведено синьою рамкою;
   - **мала верхня ручка, обертання** — зміна значення вибраного рядка;
@@ -273,8 +302,29 @@ Tested on one unit. Use at your own risk. Not affiliated with FNIRSI. Please rep
   - **Час роботи сильно залежить від навантаження.** Криву виміряно з одним увімкненим каналом і **генератором на 1 В**: приблизно **85 хвилин** від повного заряду до вимкнення. Генератор віддає енергію з батареї, тому він найбільший споживач; на **3 В** батарея сідає значно швидше. Лише з осцилографом чи мультиметром (без генератора) прилад працює помітно довше, а відсоток у середині діапазону може бути завищений на кілька відсотків.
 - **Сторінка USB-диска: кнопку «Увімк.» обведено синьою рамкою.** У заводській прошивці це сірий напис, не схожий на кнопку.
 
+### Що додано в 1.7
+- **Мультиметр: мала верхня ручка перемикає функцію.** Обертання вправо — наступна піктограма функції, вліво — попередня, у тому ж порядку, що на екрані (Авто → V → Ω → … → mA → A). На краях зупиняється, по колу не переходить. Натискання ручки працює як раніше (постійна/змінна). На сторінках осцилографа й генератора ручка працює як у 1.6.
+  - Увага: дійшовши до **mA** чи **A**, ви перемикаєте прилад на вимір струму. Перед виміром перевірте, в яких гніздах щупи.
+- **Мультиметр: фільтр проти викидів і шуму.** Діє на показ ще до екрана, тож і велике число, і графік, і «Макс.»/«Мін.» показують уже відфільтроване значення.
+  - **Поодинокі викиди прибрано:** показується медіана трьох останніх вимірів. Значення, що стрибнуло на один вимір і повернулося, не показується.
+  - **Біля нуля (постійна напруга менше 0,014 В)** значення показується, лише якщо три останні виміри збігаються в межах 0,0003 В; інакше показується 0,0000. Висячі щупи ловлять наведення (досить руки біля гнізда VΩ) і раніше показували випадкові мілівольти; тепер показ стоїть на нулі. Справжня стабільна мала напруга показується, як і раніше.
+  - **Ціна:** показ запізнюється на один вимір (близько 0,3 с), мала напруга з'являється через 2–3 виміри, опір встановлюється трохи повільніше. Справжній короткий перехідний процес (наприклад, розряд входу після від'єднання) видно й далі, якщо він триває два виміри чи довше.
+- **Нагадування про не вимкнений генератор.** Якщо вихід генератора ввімкнено (Run) і **5 хвилин** не торкатися кнопок, ручок чи екрана, прилад подає **три короткі писки** і повторює їх кожні 5 хвилин. Будь-яка кнопка, ручка чи дотик починає відлік заново, вимкнення виходу (Stop) прибирає писк. Працює на будь-якій сторінці, бо генератор працює у фоні. Генератор — найбільший споживач батареї (див. 1.6).
+- **Команди USB для програми на ПК.** Нові команди на віртуальному COM-порту (`PING`, `STA?`, `DMM?`, `SET?`) дають комп'ютеру прочитати мультиметр (функцію, значення, одиницю, постійна/змінна, HOLD, REL) і виміри осцилографа, увімкнені на екрані. Заводські команди не змінено. Команди лише читають: змінити налаштування чи калібрування ними не можна.
+
+### Програма для ПК (нова, публікується разом з 1.7)
+`2d15p_pc.py` показує виміри мультиметра й осцилографа на комп'ютері: велике табло, графік, статистика, журнал у CSV. Інтерфейс англійською й українською (Settings → Language / «Налаштування» → «Мова»).
+- **Потрібна прошивка 1.7** (команди вище). З іншою прошивкою програма прилад не знайде.
+- **Що потрібно:** Python 3 (перевірено на Windows; на Linux має працювати, але не перевірялося) і пакет `pyserial`: `pip install pyserial`. Для кнопки знімка ще `pip install pillow`.
+- **Запуск:** `python 2d15p_pc.py`. Прилад знаходиться автоматично на своєму COM-порту. `python 2d15p_pc.py --demo` запускає програму без приладу.
+- **Без Python (Windows):** `2D15P_PC.exe` з релізу (та сама програма, упакована PyInstaller, 16,9 МБ). SHA-256 `5fe9013a6e19d73ff53477c86eb6e794f8c4de0c9dd3c425b8e96c2a59786794`.
+  - Під час першого запуску Windows може показати «Windows захистила ваш ПК», бо файл не має цифрового підпису: натисніть «Докладніше» → «Усе одно запустити».
+  - [Перевірка VirusTotal](https://www.virustotal.com/gui/file/5fe9013a6e19d73ff53477c86eb6e794f8c4de0c9dd3c425b8e96c2a59786794): 5 з 69 антивірусів позначають файл, і всі вони евристичні чи на основі машинного навчання (Arctic Wolf, Bkav Pro, DeepInstinct, SecureAge, SentinelOne Static ML); Microsoft, Kaspersky, ESET, BitDefender, Avast та інші нічого не знаходять. Це відоме хибне спрацювання для програм, упакованих PyInstaller. Якщо не довіряєте .exe, користуйтеся файлом `.py`: його код відкритий.
+- ⚠️ **Поки прилад підключено кабелем USB, «земля» щупів осцилографа з'єднана із землею комп'ютера (виміряно: 0 Ом).** Не чіпляйте «крокодил» щупа до точок, що не мають потенціалу землі (мережа, гарячі частини імпульсних блоків живлення, плаваючі кола). Для таких вимірів від'єднайте USB і працюйте від батареї. Програма показує це попередження під час кожного запуску.
+- Програма лише читає те, що виміряв прилад: сама нічого не вимірює і функцій калібрування не має.
+
 ### Що НЕ змінено
-- **Вимірювання й калібрування** працюють за заводською логікою.
+- **Вимірювання й калібрування** працюють за заводською логікою; у 1.7 лише показ мультиметра фільтрується перед виведенням (див. вище).
 - Вади в ПЛІС (див. нижче) з боку мікроконтролера не виправити.
 
 ### Встановлення
@@ -282,7 +332,7 @@ Tested on one unit. Use at your own risk. Not affiliated with FNIRSI. Please rep
 
 1. Завантажте з сайту FNIRSI **офіційну** прошивку V2.7.0.7 і розпакуйте архів. Потрібен файл `2D15P_V2.7.0.7_260826.bin`.
 2. Відкрийте **Rom Patcher JS**: https://www.marcrobledo.com/RomPatcher.js/ (працює в браузері, і на телефоні теж, нічого встановлювати не треба).
-3. У полі «ROM file» оберіть файл прошивки, у полі «Patch file» — патч потрібної версії (`...-1.2.bps` … `...-1.6.bps`), натисніть «Apply patch» і збережіть результат.
+3. У полі «ROM file» оберіть файл прошивки, у полі «Patch file» — патч потрібної версії (`...-1.2.bps` … `...-1.7.bps`), натисніть «Apply patch» і збережіть результат.
    *Альтернатива для комп'ютера: програма Floating IPS (Flips).*
 4. Переконайтеся, що збережений файл називається **точно** `2D15P_V2.7.0.7_260826.bin`. Якщо браузер додав до назви щось своє, перейменуйте. Для перевірки: CRC32 результату — у таблиці вище.
 5. На приладі (заводська англійська версія): кнопка **Menu** → **USB Sharing** → **ON**. Прилад з'явиться на комп'ютері як USB-диск.
@@ -336,6 +386,7 @@ FNIRSI підтвердили: 2D15P випускається в **різних 
 ---
 
 ## Changelog / Історія версій
+- **1.7** — Multimeter: small top knob switches the function (stops at the ends, press stays DC/AC); filter against spikes (median of three readings) and noise near zero (DC voltage below 0.014 V shown only when stable); reminder beeps every 5 min while the generator output is on and the device is idle; USB commands `PING`, `STA?`, `DMM?`, `SET?` for the new PC program `2d15p_pc.py` (also as `2D15P_PC.exe`). / мультиметр: мала верхня ручка перемикає функцію (на краях зупиняється, натискання — постійна/змінна); фільтр проти викидів (медіана трьох вимірів) і шуму біля нуля (постійна напруга менше 0,014 В лише стабільна); писк кожні 5 хв, поки вихід генератора ввімкнено, а прилад без дії; команди USB `PING`, `STA?`, `DMM?`, `SET?` для нової програми на ПК `2d15p_pc.py` (також як `2D15P_PC.exe`).
 - **1.6** — Generator controlled with the knobs (large knob press: row; top knob turn: value; top knob press: frequency step 1 Hz…1 MHz); long press of Menu cycles oscilloscope → multimeter → generator; battery percentage instead of the icon, measured on a real discharge curve, red below 20 %, yellow lightning while charging, never rises on battery and falls at a limited rate; ON button on the USB drive page framed. / керування генератором ручками (натискання великої — рядок; обертання верхньої — значення; натискання верхньої — крок частоти 1 Гц…1 МГц); довге натискання Menu по колу перемикає осцилограф → мультиметр → генератор; відсотки заряду замість значка за виміряною кривою розряду, червоні нижче 20 %, жовта блискавка під час заряджання, без зарядки не ростуть і спадають з обмеженою швидкістю; рамка навколо кнопки «Увімк.» на сторінці USB-диска.
 - **1.5** — Relative measurement (REL) in the multimeter: long press Run, the LED next to Run is the indicator; Single restores the previous trigger mode; "Max" above "Min"; averaged battery reading against sudden shutdowns; Ukrainian Display menu labels. / відносний вимір (REL) у мультиметрі: довге натискання Run, індикатор — світлодіод біля Run; Single повертає попередній режим запуску; «Макс.» над «Мін.»; усереднення виміру батареї проти раптових вимкнень; переклад меню «Дисплей» («Згасання» замість «Післясвічення»).
 - **1.4** — Menu key in the generator and multimeter; amber plate on the frequency while the hidden filter is active (below 4.19 MHz), in the measurement list and the F field; Normal trigger ("Afterglow") and memory depth added to known issues. / кнопка Menu в генераторі й мультиметрі; бурштинова плашка на частоті, коли діє прихований фільтр (нижче 4,19 МГц), у списку вимірювань і в полі F; до відомих вад додано нормальний запуск («Післясвічення») і глибину пам'яті.
