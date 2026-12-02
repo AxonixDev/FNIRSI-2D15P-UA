@@ -16,7 +16,7 @@ try:
 except ImportError:
     serial = None
 
-VERSION = "0.4"
+VERSION = "0.4.1"
 REPO = "https://github.com/AxonixDev/FNIRSI-2D15P-UA"
 
 # ---------------------------------------------------------------- тексти
@@ -299,7 +299,10 @@ class Device:
         func, unit, digits, flag, hold, rel, relf = struct.unpack_from("<7B", r, 2)
         sub = r[9]            # 1 = постійний, 2 = змінний (прошивка PC3+; у PC2 тут завжди 0)
         val, ref = struct.unpack_from("<2f", r, 12)
-        if rel and relf == func and unit < len(REL_SCALE) and REL_SCALE[unit]:
+        # REL у прошивці зберігає функцію кодом заголовка [+0x461]: 1 пост. напруга, 3 опір, 5 діод, 7 ємність;
+        # [+0x460] нумерує інакше (1, 2, 4, 5). 0 = Авто: функцію визначає прилад, приймаємо.
+        relf_ok = func == 0 or {1: 1, 3: 2, 5: 4, 7: 5}.get(relf) == func
+        if rel and relf_ok and unit < len(REL_SCALE) and REL_SCALE[unit]:
             val -= ref / REL_SCALE[unit]
         else:
             rel = 0
